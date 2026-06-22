@@ -1,0 +1,6 @@
+{
+  "name": "SunnyBloom Bio-Garden Palace",
+  "description": "An immersive, premium plant diagnostics and monitoring deck comprising 10 modules with animated 3D flows, active bio-sensing telemetry, and an expert AI Botanist Diagnostics Core.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@keyframes mario-bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-3px) rotate(1.5deg); }
+}
+
+@keyframes mario-leg-left {
+  0%, 100% { transform: rotate(-25deg) translateY(0); }
+  50% { transform: rotate(25deg) translateY(-2px); }
+}
+
+@keyframes mario-leg-right {
+  0%, 100% { transform: rotate(25deg) translateY(-2px); }
+  50% { transform: rotate(-25deg) translateY(0); }
+}
+
+@keyframes mario-arm-left {
+  0%, 100% { transform: rotate(30deg); }
+  50% { transform: rotate(-30deg); }
+}
+
+@keyframes mario-arm-right {
+  0%, 100% { transform: rotate(-30deg); }
+  50% { transform: rotate(30deg); }
+}
+
+/* 3D Folding Double Door Opening keyframes */
+@keyframes door-left-open {
+  0% { transform: perspective(1200px) rotateY(0deg); opacity: 1; }
+  100% { transform: perspective(1200px) rotateY(-105deg); opacity: 0; }
+}
+
+@keyframes door-right-open {
+  0% { transform: perspective(1200px) rotateY(0deg); opacity: 1; }
+  100% { transform: perspective(1200px) rotateY(105deg); opacity: 0; }
+}
+
+.animate-mario-bob {
+  animation: mario-bob 0.4s infinite ease-in-out;
+}
+.animate-mario-leg-left {
+  animation: mario-leg-left 0.4s infinite ease-in-out;
+  transform-origin: top center;
+}
+.animate-mario-leg-right {
+  animation: mario-leg-right 0.4s infinite ease-in-out;
+  transform-origin: top center;
+}
+.animate-mario-arm-left {
+  animation: mario-arm-left 0.4s infinite ease-in-out;
+  transform-origin: top center;
+}
+.animate-mario-arm-right {
+  animation: mario-arm-right 0.4s infinite ease-in-out;
+  transform-origin: top center;
+}
+
+.animate-door-left {
+  animation: door-left-open 1.2s forwards cubic-bezier(0.25, 1, 0.5, 1);
+  transform-origin: left center;
+}
+.animate-door-right {
+  animation: door-right-open 1.2s forwards cubic-bezier(0.25, 1, 0.5, 1);
+  transform-origin: right center;
+}
+
+/* CARTOON GARGANTUAN AMUSEMENT KEYFRAMES */
+@keyframes cartoon-run-horizontal-classic {
+  0% { transform: translateX(-5vw) scaleX(1); }
+  49% { transform: translateX(85vw) scaleX(1); }
+  50% { transform: translateX(85vw) scaleX(-1); }
+  99% { transform: translateX(-5vw) scaleX(-1); }
+  100% { transform: translateX(-5vw) scaleX(1); }
+}
+
+@keyframes cartoon-jump-high {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  45% { transform: translateY(-45px) scale(0.9, 1.25); }
+  50% { transform: translateY(-50px) scale(0.85, 1.3); }
+  85% { transform: translateY(0) scale(1.12, 0.82); }
+}
+
+@keyframes cartoon-sway-plant {
+  0%, 100% { transform: rotate(-6deg) scale(1); }
+  50% { transform: rotate(6deg) scale(1.05); }
+}
+
+@keyframes cartoon-float-gentle {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-16px) scale(0.97); }
+}
+
+@keyframes rainbow-glow-text {
+  0%, 100% { color: #f43f5e; text-shadow: 0 0 10px rgba(244, 63, 94, 0.4); }
+  25% { color: #eab308; text-shadow: 0 0 10px rgba(234, 179, 8, 0.4); }
+  50% { color: #10b981; text-shadow: 0 0 10px rgba(16, 185, 129, 0.4); }
+  75% { color: #06b6d4; text-shadow: 0 0 10px rgba(6, 182, 212, 0.4); }
+}
+
+.animate-cartoon-run-slow {
+  animation: cartoon-run-horizontal-classic 24s infinite linear;
+}
+.animate-cartoon-run-fast {
+  animation: cartoon-run-horizontal-classic 14s infinite linear;
+}
+.animate-cartoon-jump-slow {
+  animation: cartoon-jump-high 1.8s infinite ease-in-out;
+}
+.animate-cartoon-jump-fast {
+  animation: cartoon-jump-high 1.1s infinite cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.animate-cartoon-sway {
+  animation: cartoon-sway-plant 2.5s infinite ease-in-out;
+  transform-origin: bottom center;
+}
+.animate-cartoon-float {
+  animation: cartoon-float-gentle 3.5s infinite ease-in-out;
+}
+.animate-rainbow-text {
+  animation: rainbow-glow-text 8s infinite linear;
+}
+
+/* CARTOON BUDDIES ADDITIONAL HIGH ENERGY KEYFRAMES */
+@keyframes bubble-floating {
+  0% { transform: translateY(120%) scale(0.7); opacity: 0; }
+  15% { opacity: 0.8; }
+  85% { opacity: 0.8; }
+  100% { transform: translateY(-240px) scale(1.3); opacity: 0; }
+}
+
+@keyframes cartoon-individual-jump {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  25% { transform: scale(1.15, 0.85); }
+  45% { transform: translateY(-55px) scale(0.85, 1.25); }
+  60% { transform: translateY(-50px) scale(0.9, 1.2); }
+  80% { transform: translateY(0) scale(1.15, 0.85); }
+}
+
+@keyframes running-cartoons-loop {
+  0% { transform: translateX(-120px) scaleX(1); }
+  48% { transform: translateX(450px) scaleX(1); }
+  50% { transform: translateX(450px) scaleX(-1); }
+  98% { transform: translateX(-120px) scaleX(-1); }
+  100% { transform: translateX(-120px) scaleX(1); }
+}
+
+@keyframes particle-spark-burst {
+  0% { transform: scale(0.4) translate(0, 0); opacity: 1; }
+  100% { transform: scale(1.3) translate(var(--tw-translate-x, 0px), -100px); opacity: 0; }
+}
+
+@keyframes pulse-gentle-keyframes {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+@keyframes wiggle-hand {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+.animate-bubble {
+  animation: bubble-floating 8s infinite ease-in;
+}
+
+.animate-cartoon-jump {
+  animation: cartoon-individual-jump 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.animate-running-cartoons {
+  animation: running-cartoons-loop 12s infinite linear;
+}
+
+.animate-particle-spark {
+  animation: particle-spark-burst 0.7s forwards ease-out;
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle-keyframes 3s infinite ease-in-out;
+}
+
+.animate-wiggle {
+  animation: wiggle-hand 1.5s infinite ease-in-out;
+}
+
+
